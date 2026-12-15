@@ -18,5 +18,8 @@ desktop/src-tauri/resources/data/
 *.db-shm
 *.sqlite
 *.sqlite3
+# Agent 文档
+AGENTS.md
+
 # Tauri 构建时生成的权限 schema（IDE 辅助文件，纯派生）
 desktop/src-tauri/gen/
