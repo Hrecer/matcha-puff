@@ -182,5 +182,5 @@ pnpm plugin:validate    # 校验所有插件定义
 
 ## 许可协议
 
-本项目采用 [Apache License 2.0](LICENSE) 授权。
+本项目采用 [MIT License](LICENSE) 授权。
 
